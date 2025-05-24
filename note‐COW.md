@@ -6,6 +6,8 @@
 1.只在 fork 中复制 `aspace` 时开始记录页面引用计数，在结构体 A 中记录已经映射的物理页（跳过共享内存, 内核内存）。
 发生page fault时，是 A 中的物理页，并且是写异常，执行 COW 的 pge fault.
 
+2.将页面引用计数放到 `Bankend` 中
+
 ### api
 复制页表
 copy_mappings_from，clear_mappings
