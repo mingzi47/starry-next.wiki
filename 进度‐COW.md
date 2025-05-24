@@ -1,4 +1,4 @@
-##
+
 
 实现 COW 特性包括三个部分，识别内存为 COW， 处理 page fault 和 物理页引用计数。
 
@@ -11,6 +11,8 @@
   2. 在每个 MemArea 分别对已映射的物理页引用计数
 
 主要分析 page reference count
+
+## 设计
 
 复制页表
 copy_mappings_from，clear_mappings
